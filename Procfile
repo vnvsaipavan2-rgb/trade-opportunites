@@ -1,0 +1,1 @@
+web: gunicorn chatbot.slack:flask_app
